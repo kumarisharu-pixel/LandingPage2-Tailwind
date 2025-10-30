@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwindcss - Flex & Grid</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Righteous&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./font.css" />
+    <style>
+      html,
+      body {
+        font-family: "Righteous", sans-serif;
+      }
+    </style>
+  </head>
+  <body >
+  <section class=" min-h-screen  bg-gradient-to-r from-indigo-700 to-purple-800 text-white ">
+    
+  
+  <!-- Navbar -->
+  <header
+      class="bg-white text-black text-bold flex justify-between items-center px-5 py-2 shadow-md ">
+    <div class="flex items-center space-x-3">
+      <img src="./assets/pic1.png " alt="logo" class="w-[100px]">
+             
+     
+      </div>
+
+      <nav>
+        <ul class="hidden md:flex space-x-10 font-righteous font-medium text-gray-700">
+          <li class=" hover:underline hover:decoration-blue-500 cursor-default"><a href="#">Home</a></li>
+          <li class=" hover:underline hover:decoration-blue-500 cursor-default"><a href="#">About</a></li>
+          <li class=" hover:underline hover:decoration-blue-500 cursor-default"><a href="#">Courses</a></li>
+          <li class=" hover:underline hover:decoration-blue-500 cursor-default"><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+            <div class="w-1/4 flex items-center text-gray-400 gap-[20px] justify-center">
+            <img src="./assets/icon.png">
+            <img src="./assets/icon2.png">
+            <img src="./assets/icon3.png">
+          </div>
+          
+      <div class="flex items-center space-x-4">
+        <button class="text-gray-700 font-medium hover:underline hover:decoration-blue-500 cursor-default">Login</button>
+        <button
+          class="bg-gradient-to-r from-blue-600 to-purple-700 px-5 py-2 rounded-full text-white font-semibold hover:underline hover:decoration-blue-500 cursor-default"
+        >
+          Signup
+        </button>
+      </div>
+    </header>
+<main class="flex flex-col lg:flex-row items-center justify-between px-20 py-1 mt-15">
+
+
+      
+        <div class="max-w-lg">
+        <p class="uppercase tracking-widest text-sm text-gray-200 mb-4">
+          Successful coaches are visionaries
+        </p>
+        <h1 class="text-5xl font-bold leading-tight mb-6  hover:underline hover:decoration-blue-500 cursor-default">
+          Good <span class="text-blue-300">Coaching</span> is<br />
+          good teaching & <br>nothing else.
+        </h1>
+
+         <div class="flex space-x-4 mb-6">
+          <button class="border border-white px-6 py-2 rounded font-medium  hover:border-blue-400"
+        >
+          View Courses
+          </button>
+          <button class=" px-6 py-2  font-medium  hover:underline hover:decoration-blue-500 cursor-pointer">
+            Get Free Consultation
+          </button>
+          </div>
+          <div class="mt-20">
+   <div
+          class="bg-white rounded flex items-center justify-between overflow-hidden max-w-md hover:border-cyan-400 hover:shadow-[0_0_15px_2px_rgba(0,255,255,0.6)] "
+        >
+          
+        
+          <input type="text" 
+       class="block w-full  text-gray-900  
+              bg-gray-50 text-sm focus:ring-blue-500 focus:border-blue-500 
+              placeholder-gray-400" 
+       placeholder="What do you want to learn today?">
+          <div
+            class=" py-2 text-white font-semibold"
+          >
+            
+         <img src="./assets/Button.png">
+         </div>
+        </div>
+      </div>
+    </div>
+</div>
+
+<div class="max-w-xl">
+    <div class="flex justify-between space-x-7">
+      <!-- Vertical line -->
+      <div class="flex flex-col justify-center">
+        <div class="w-px h-40 bg-cyan-400 mb-5"></div>
+        <div class="text-cyan-400 text-xs font-size-5">"</div>
+      </div>
+
+      <!-- Quote text -->
+      <div>
+        <h3 class="font-semibold text-sm text-cyan-300 mb-1">Shyam</h3>
+        <p class="font-semibold text-sm text-white/90 leading-relaxed">
+          In a coaching role, you ask the questions <br>and rely more on your<br> staff, 
+          who become the experts,<br> to provide the information.
+        </p>
+        <p class="text-cyan-400 mt-2 text-sm font-medium">4.9</p>
+      </div>
+    </div>
+  </div>
+ 
+
+<div class="relative flex justify-evenly w-100 items-center">
+<div class="flex-1 relative flex justify-center ">
+ <img src="./assets/women.png" alt="Teacher"
+  class="w-[75%] h-full flex items-center object-cover relative z-10 contrast-110 saturate-105 drop-shadow-2xl"/>
+     <div
+    class="absolute -top-10 left-1/2 -translate-x-1/2
+           h-[520px] w-[520px] rounded-full
+           bg-[radial-gradient(circle,rgba(255,255,255,0.9)_0%,rgba(255,255,255,0.5)_35%,rgba(255,255,255,0)_80%)]
+           blur-[20px] pointer-events-none bg-blend-lighten"
+    aria-hidden="true"> 
+    
+</main>
+</div>
+</div>
+ 
+    <section class="border-blue-400 border from-indigo-900/30 to-purple-800/30 px-8  py-8 mt-2 hover:shadow-[0_0_25px_rgba(59,130,246,0.6)]">
+    <div class="flex justify-center items-center gap-30 flex-wrap opacity-90">
+      <img src="./assets/spotify.png" class=" h-6 grayscale hover:border-blue-400 hover:scale-105 cursor-pointer" />
+      <img src="./assets/amazon1.png" class="h-6 grayscale hover:border-blue-400 hover:scale-105 cursor-pointer" />
+      <img src="./assets/spotify2.png" class="h-6 grayscale hover:border-blue-400 hover:scale-105 cursor-pointer" />
+      <img src="./assets/logitech.png" class="h-6 grayscale hover:border-blue-400 hover:scale-105 cursor-pointer" />
+      <img src="./assets/cisco.png" class="h-6 grayscale hover:border-blue-400 hover:scale-105 cursor-pointer" />
+      <img src="./assets/amazon.png"  class="h-6 grayscale hover:border-blue-400 hover:scale-105 cursor-pointer" />
+    </div>
+ 
+  
+  </section>
+<section class="bg-blue-100 py-5 px-3 md:px-10">
+  
+  <!-- Section2 class=" w-75  rounded-lg drop-shadow-2xl "/>-->
+  <div class="text-center mb-12 ">
+   
+    <h2 class=" font-righteous text-4xl font-bold text-gray-800 hover:underline hover:decoration-blue-500">
+      Featured <span class="text-blue-600">Course</span>
+    </h2>
+    <p class="text-black mt-2 text-sm md:text-base hover:underline hover:decoration-blue-500">
+      The featured courses are we invented our teaching part
+    </p>
+  </div>
+  
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10 px-50">
+  
+    <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl hover:border-blue-400  transition-all duration-300 overflow-hidden border border-gray-100">
+      <img src="./assets/mask.png" alt="Course 1" class="w-full h-50 object-cover" />
+      <div class="p-4">
+      <div class="flex justify-between text-gray-500 p-4">
+        <span>1,887 Students</span>
+          <span >03h 50m</span>
+          </div>
+        <h3 class="font-medium text-gray-800 text-lg mb-2">Motion Graphics: Create a Nice Typography Animation</h3>
+        <div class="flex justify-between items-center text-sm text-gray-500">
+        </div>
+       
+        <p class="mt-3 font-medium text-gray-400">Rs. 499</p>
+      </div>
+    </div>
+  
+
+    <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl hover:border-blue-400  transition-all duration-300 overflow-hidden border border-gray-100">
+      <img src="./assets/mask1.png" alt="Course 2" class="w-full h-50 object-cover" />
+      <div class="p-4">
+        <div class="flex justify-between text-gray-500 p-4">
+         <span>1,511 Students</span>
+          <span>02h 30m</span>
+          </div>
+        <h3 class="font-medium text-gray-800 text-lg mb-2">Advance PHP knowledge with JS to make smart web</h3>
+        <div class="flex justify-between items-center text-sm text-gray-500">
+         
+        </div>
+        <p class="mt-3 font-medium text-gray-400">Rs. 499</p>
+      </div>
+    </div>
+
+   
+    <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl hover:border-blue-400  transition-all duration-300 overflow-hidden border border-gray-100">
+      <img src="./assets/mask2.png" alt="Course 3" class="w-full h-50 object-cover" />
+      <div class="p-4">
+         <div class="flex justify-between text-gray-500 p-4">
+          <span>2,057 Students</span>
+          <span>05h 20m</span>
+          </div>
+        <h3 class="font-medium text-gray-800 text-lg mb-2">Education Software and PHP and JS System Script</h3>
+        <div class="flex justify-between items-center text-sm text-gray-500">
+        
+        </div>
+        <p class="mt-3 font-medium text-gray-400">Rs. 499</p>
+      </div>
+    </div>
+
+   
+    <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl hover:border-blue-400  transition-all duration-300 overflow-hidden border border-gray-100">
+      <img src="./assets/mask3.png" alt="Course 4" class="w-full h-50 object-cover" />
+      <div class="p-4">
+            <div class="flex justify-between text-gray-500 p-4">
+          <span>6,415 Students</span>
+          <span>04h 00m</span>
+            </div>
+        <h3 class="font-medium text-gray-800 text-lg mb-2">The Complete Financial Analyst Training & Investing</h3>
+        <div class="flex justify-between items-center text-sm text-gray-500">
+       </div>
+        <p class="mt-3 font-medium text-gray-400">Rs. 499</p>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-xl shadow-lg hover:shadow-2xl hover:border-blue-400  transition-all duration-300 overflow-hidden border border-gray-100">
+      <img src="./assets/mask4.png" alt="Course 5" class="w-full h-50 object-cover" />
+      <div class="p-4">
+         <div class="flex justify-between text-gray-500 p-4">
+           <span>999 Students</span>
+          <span>03h 45m</span>
+        </div>
+        <h3 class="font-medium text-gray-800 text-lg mb-2">Marketing 2023: Complete Guide To Instagram Growth</h3>
+        <div class="flex justify-between items-center text-sm text-gray-500">
+        </div>
+        <p class="mt-3 font-medium text-gray-400">Rs. 499</p>
+      </div>
+    </div>
+
+  
+    <div class="bg-white rounded-lg shadow-lg hover:shadow-2xl hover:border-blue-400 transition-all duration-300 overflow-hidden border border-gray-100">
+      <img src="./assets/mask5.png" alt="Course 6" class="w-full h-50 object-cover" />
+      <div class="p-4">
+         <div class="flex justify-between text-gray-500 p-4">
+           <span>1,026 Students</span>
+          <span>06h 10m</span>
+          </div>
+        <h3 class="font-medium text-gray-800 text-lg mb-2">Learn 3D Modelling and Design for Beginners</h3>
+        <div class="flex justify-between items-center text-sm text-gray-500">
+         
+        </div>
+        <p class="mt-3 font-medium text-gray-400">Rs. 499</p>
+      </div>
+    </div>
+
+  </div>
+
+  
+  <div class="text-center mt-10">
+    <button class="bg-gradient-to-r from-indigo-500 to-purple-600 text-white px-6 py-3 rounded  hover:underline hover:decoration-blue-500 hover:from-indigo-600 hover:to-purple-700 transition-all duration-300">
+      Explore Courses
+    </button>
+  </div>
+</section>
+
+</section>
+
+<section class="bg-gradient-to-r from-blue-800 via-indigo-800 to-purple-800 py-20 text-white relative overflow-hidden">
+
+  <div class="absolute left-0 top-1/2 transform -translate-y-1/2 w-72 h-72 bg-blue-600/20 rounded-full blur-3xl"></div>
+
+  <!-- Content Container -->
+  <div class="relative z-10 text-center px-10 md:px-30 p-5">
+
+    <!-- Heading -->
+    <h2 class="text-3xl md:text-4xl font-bold mb-4">
+      Why <span class="text-blue-300">learn</span> with our courses?
+    </h2>
+    <p class="text-blue-100 max-w-2xl mx-auto mb-16">
+      We are providing the best courses and top classes.  <br>
+      And extraordinary placement training.....
+    </p>
+    
+ 
+
+    <!-- Features Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-5  gap-5 md:gap-12 ">
+         
+    
+
+      
+      <div class="flex flex-col items-center text-center space-y-4">
+        <div class="bg-blue-600/30 p-2 rounded-full">
+         
+         <img src="./assets/learn.png" >
+        </div>
+        <h3 class="font-semibold text-lg">01. Learn</h3>
+        <p class="text-sm text-blue-200 max-w-xs">
+          Learn continually. There is always <br>"one more thing to learn".
+        </p>
+      </div>
+
+      <div class="hidden md:flex justify-evenly">
+        <div class="h-60 border-l border-dotted border-white"></div>
+      </div>
+
+     
+
+     
+      <div class="flex flex-col items-center text-center space-y-4">
+        <div class="bg-blue-600/30 p-5 rounded-full">
+         <img src="./assets/study1.png" >
+        </div>
+        <h3 class="font-semibold text-lg">02. Graduate</h3>
+        <p class="text-sm text-blue-200 max-w-xs">
+          Be bold, be courageous,<br> be your best.
+        </p>
+      </div>
+
+        <div class="hidden md:flex justify-evenly">
+      <div class="h-60 border-l border-dotted border-white"></div>
+      </div>
+
+    
+
+      
+      <div class="flex flex-col items-center text-center space-y-4">
+        <div class="bg-blue-600/30 p-5 rounded-full">
+          <img src="./assets/work.png" >
+        </div>
+        <h3 class="font-semibold text-lg">03. Work</h3>
+        <p class="text-sm text-blue-200 max-w-xs">
+          Great companies are built in <br>the office, with hard work put <br>in by team.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+  
+  <!-- Section2 -->
+   <section class="bg-blue-100 py-20 px-6 text-blue md:px-23">
+  <div class="text-center mb-12 ">
+   
+    <h2 class=" font-righteous text-4xl font-bold text-gray-800 hover:underline hover:decoration-blue-500">
+      Top <span class="text-blue-600">Categories</span>
+    </h2>
+    <p class="text-black mt-2 text-sm md:text-base hover:underline hover:decoration-blue-500">
+      100+ unique online couse designs
+    </p>
+  </div>
+ 
+
+
+     <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+    
+   
+    <div class="bg-white rounded-lg shadow-lg hover:shadow-2xl hover:border-blue-700 transition-all duration-300 overflow-hidden border border-gray-100 text-center p-2">
+      <div class="bg-white w-50 h-50 mx-auto flex items-center justify-center rounded-lg mb-4">
+        <img src="./assets/box1.png" alt="Digital Marketing" class="w-20 h-20 object-contain" />
+       </div>
+       <h3 class="font-medium text-black mb-7 hover:underline hover:decoration-blue-500 cursor-default">Digital <br>Marketing</h3>
+        <p class="mt-3 font-medium text-gray-600 text-sm hover:underline hover:decoration-blue-500 cursor-default">25 courses</p>
+      </div>
+ 
+        
+      <div class="bg-white rounded-lg shadow-lg hover:shadow-2xl hover:border-blue-400 transition-all duration-300 overflow-hidden border border-gray-100 text-center p-2">
+      <div class="bg-white w-50 h-50 mx-auto flex items-center justify-center rounded-lg mb-4">
+        <img src="./assets/box2.png" alt="Digital Marketing" class="w-20 h-20 object-contain" />
+       </div>
+       <h3 class="font-medium text-black mb-7 hover:underline hover:decoration-blue-500 cursor-default">Web<br> Development</h3>
+        <p class="mt-3 font-medium text-gray-600 text-sm hover:underline hover:decoration-blue-500 cursor-default">16 courses</p>
+      </div>
+  
+
+      <div class="bg-white rounded-lg shadow-lg hover:shadow-2xl hover:border-blue-400 transition-all duration-300 overflow-hidden border border-gray-100 text-center p-2">
+      <div class="bg-white w-50 h-50 mx-auto flex items-center justify-center rounded-lg mb-4">
+        <img src="./assets/box3.png" alt="Digital Marketing" class="w-20 h-20 object-contain" />
+       </div>
+       <h3 class="font-medium text-black mb-7 hover:underline hover:decoration-blue-500 cursor-default">Art &<br> Humanities</h3>
+        <p class="mt-3 font-medium text-gray-600 text-sm hover:underline hover:decoration-blue-500 cursor-default">76 courses</p>
+      </div>
+  
+
+      <div class="bg-white rounded-lg shadow-lg hover:shadow-2xl hover:border-blue-400 transition-all duration-300 overflow-hidden border border-gray-100 text-center p-2">
+      <div class="bg-white w-50 h-50 mx-auto flex items-center justify-center rounded-lg mb-4">
+        <img src="./assets/box4.png" alt="Digital Marketing" class="w-20 h-20 object-contain" />
+       </div>
+       <h3 class="font-medium text-black mb-7 hover:underline hover:decoration-blue-500 cursor-default">Personal<br> Development</h3>
+        <p class="mt-3 font-medium text-gray-600 text-sm hover:underline hover:decoration-blue-500 cursor-default">22 courses</p>
+      </div>
+  
+
+      <div class="bg-white rounded-lg shadow-lg hover:shadow-2xl hover:border-blue-400 transition-all duration-300 overflow-hidden border border-gray-100 text-center p-2">
+      <div class="bg-white w-50 h-50 mx-auto flex items-center justify-center rounded-lg mb-4">
+        <img src="./assets/box5.png" alt="Digital Marketing" class="w-20 h-20 object-contain" />
+       </div>
+       <h3 class="font-medium text-black mb-7 hover:underline hover:decoration-blue-500 cursor-default">IT and<br>Software</h3>
+        <p class="mt-3 font-medium text-gray-600 text-sm hover:underline hover:decoration-blue-500 cursor-default">110 courses</p>
+      </div>
+  
+
+      <div class="bg-white rounded-lg shadow-lg hover:shadow-2xl hover:border-blue-400 transition-all duration-300 overflow-hidden border border-gray-100 text-center p-2">
+      <div class="bg-white w-50 h-50 mx-auto flex items-center justify-center rounded-lg mb-4">
+        <img src="./assets/box6.png" alt="Digital Marketing" class="w-20 h-20 object-contain" />
+       </div>
+       <h3 class="font-medium text-black mb-7 hover:underline hover:decoration-blue-500 cursor-default">Graffic<br>Design</h3>
+        
+      </div>
+  
+      <div class="mt-10"></div>
+    
+
+      </section> 
+
+      <section class="flex flex-col items-center justify-center  py-20 bg-white">
+       <img src="./assets/Subscribe.png" 
+       class="w-[90%] md:w-[800px]">
+
+       <img src="./assets/Poly.png" class=" flex absolute   left-[22%] w-10" />
+     <img src="./assets/Poly.png" class=" flex relative   right-[-30%] w-10" />
+     
+      </section>
+
+      <section class="flex flex-col items-center justify-center py-20 bg-white relative">
+        <img src="./assets/rect.png" class="rounded-2xl w-[90%] md:w-[700px] shadow-2xl"/>
+        <img src="./assets/group.png" class=" flex absolute   left-[45%] w-30" />
+     
+
+      </section>
+
+   
+
+     <section class="bg-blue-100 py-20">
+  <div class="text-center mb-12">
+    <h2 class="text-3xl font-bold text-blue-700">Testimonials</h2>
+    <p class="text-gray-600 mt-2">What our students say about us</p>
+  </div>
+
+  <!-- Cards container -->
+  <div class="flex flex-col md:flex-row justify-center items-center gap-8 px-6">
+
+    <!-- CARD 1 -->
+    <div class="relative bg-white shadow-lg rounded-xl p-8 w-full md:w-[350px]">
+      <!-- Avatar -->
+      <div class="absolute -top-10 left-1/2 -translate-x-1/2">
+        <img src="./assets/th.png" alt="Student 1"
+             class="w-20 h-20 rounded-full border-4 border-white shadow-md" />
+      </div>
+
+      <p class="text-gray-700 mt-12 text-center leading-relaxed">
+        Such an amazing trainer and easily understand the entire syllabus,
+        and the guidance will be super and good to the way of explaining.
+      </p>
+
+      <!-- Star rating -->
+      <div class="flex justify-center mt-4 text-yellow-400 text-xl">
+        ★★★★☆
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="relative bg-white shadow-xl rounded-xl p-8 w-full md:w-[350px] scale-105 z-10">
+      <div class="absolute -top-10 left-1/2 -translate-x-1/2">
+        <img src="./assets/th.png" alt="Student 2"
+             class="w-20 h-20 rounded-full border-4 border-white shadow-md" />
+      </div>
+
+      <p class="text-gray-700 mt-12 text-center leading-relaxed">
+        Such an amazing trainer and easily understand the entire syllabus,
+        and the guidance will be super and good to the way of explaining.
+      </p>
+
+      <div class="flex justify-center mt-4 text-yellow-400 text-xl">
+        ★★★★★
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="relative bg-white shadow-lg rounded-xl p-8 w-full md:w-[350px]">
+      <div class="absolute -top-10 left-1/2 -translate-x-1/2">
+        <img src="./assets/th.png" alt="Student 3"
+             class="w-20 h-20 rounded-full border-4 border-white shadow-md" />
+      </div>
+
+      <p class="text-gray-700 mt-12 text-center leading-relaxed">
+        Such an amazing trainer and easily understand the entire syllabus,
+        and the guidance will be super and good to the way of explaining.
+      </p>
+
+      <div class="flex justify-center mt-4 text-yellow-400 text-xl">
+        ★★★★☆
+      </div>
+    </div>
+
+  </div>
+  <div>
+    <img src="./assets/back.png"
+    class="absolute right-20 flex gap-20">
+    <img src="./assets/next.png"
+    class="absolute  right-8 flex gap-3">
+  </div>
+</section>
+
+<footer class="bg-gradient-to-r from-purple-500 via-purple-600 to-blue-600 text-white py-10 px-6 md:px-16">
+  <div class="grid grid-cols-1 md:grid-cols-5 gap-8">
+    <!-- Connect -->
+    <div>
+      <h3 class="text-lg font-semibold mb-3">Connect</h3>
+      <img src="./assets/pic1.png"  class="mb-3 w-36">
+      <p class="text-sm text-white/80">
+        Sri Jaganath Nivas,8-1-164/345/A1,<br>
+        Pragati Colony,Mailardepally,Nawab<br>
+        Saheb Kunta,Hyd,500005
+      </p>
+    </div>
+
+    <!-- Classes -->
+    <div>
+      <h3 class="text-lg font-semibold mb-3">Classes</h3>
+      <ul class="space-y-2 text-sm text-white/80">
+        <li><a href="#" class="hover:text-white">Classroom courses</a></li>
+        <li><a href="#" class="hover:text-white">Virtual classroom courses</a></li>
+        <li><a href="#" class="hover:text-white">E-learning courses</a></li>
+        <li><a href="#" class="hover:text-white">Video courses</a></li>
+        <li><a href="#" class="hover:text-white">Offline courses</a></li>
+      </ul>
+    </div>
+
+    <!-- Community -->
+    <div>
+      <h3 class="text-lg font-semibold mb-3">Community</h3>
+      <ul class="space-y-2 text-sm text-white/80">
+        <li><a href="#" class="hover:text-white">Learners</a></li>
+        <li><a href="#" class="hover:text-white">Partners</a></li>
+        <li><a href="#" class="hover:text-white">Developers</a></li>
+        <li><a href="#" class="hover:text-white">Transactions</a></li>
+        <li><a href="#" class="hover:text-white">Blog</a></li>
+      </ul>
+    </div>
+
+    <!-- Quick Links -->
+    <div>
+      <h3 class="text-lg font-semibold mb-3">Quick Links</h3>
+      <ul class="space-y-2 text-sm text-white/80">
+        <li><a href="#" class="hover:text-white">Home</a></li>
+        <li><a href="#" class="hover:text-white">Professional Education</a></li>
+        <li><a href="#" class="hover:text-white">Courses</a></li>
+        <li><a href="#" class="hover:text-white">Admissions</a></li>
+        <li><a href="#" class="hover:text-white">Testimonials</a></li>
+        <li><a href="#" class="hover:text-white">Programs</a></li>
+      </ul>
+    </div>
+
+    <!-- More -->
+    <div>
+      <h3 class="text-lg font-semibold mb-3">More</h3>
+      <ul class="space-y-2 text-sm text-white/80">
+        <li><a href="#" class="hover:text-white">Press</a></li>
+        <li><a href="#" class="hover:text-white">Investors</a></li>
+        <li><a href="#" class="hover:text-white">Terms</a></li>
+        <li><a href="#" class="hover:text-white">Privacy</a></li>
+        <li><a href="#" class="hover:text-white">Help</a></li>
+        <li><a href="#" class="hover:text-white">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Social Icons -->
+  <div class="flex justify-center space-x-5 mt-10">
+    <a href="#" class="hover:scale-110 transition"><img src="./assets/insta.png" alt="Instagram" class="w-6 h-6"></a>
+    <a href="#" class="hover:scale-110 transition"><img src="./assets/whatsapp.png" alt="Facebook" class="w-6 h-6"></a>
+    <a href="#" class="hover:scale-110 transition"><img src="./assets/Twitter.png" alt="Twitter" class="w-6 h-6"></a>
+    <a href="#" class="hover:scale-110 transition"><img src="./assets/linkedin.png" alt="LinkedIn" class="w-6 h-6"></a>
+    <a href="#" class="hover:scale-110 transition"><img src="./assets/youtube.png" alt="YouTube" class="w-6 h-6"></a>
+  </div>
+
+  <!-- Copyright -->
+  <div class="text-center text-sm text-white/80 mt-8 border-t border-white/20 pt-4">
+    © 2025 astrauniversity. All rights reserved.
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </body>
+</html>
